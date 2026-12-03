@@ -1,0 +1,46 @@
+[System]
+Name='Activity_MEO'
+Type='mamdani'
+Version=2.0
+NumInputs=3
+NumOutputs=1
+NumRules=0
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='Moderate'
+Range=[0 300]
+NumMFs=3
+MF1='Low':'trapmf',[0 0 30 60]
+MF2='Medium':'trapmf',[30 60 120 150]
+MF3='High':'trapmf',[120 150 300 300]
+
+[Input2]
+Name='Vigorous'
+Range=[0 150]
+NumMFs=3
+MF1='Low':'trapmf',[0 0 15 30]
+MF2='Medium':'trapmf',[15 30 60 90]
+MF3='High':'trapmf',[60 90 150 150]
+
+[Input3]
+Name='Walking'
+Range=[0 300]
+NumMFs=3
+MF1='Low':'trapmf',[0 0 30 60]
+MF2='Medium':'trapmf',[30 60 120 180]
+MF3='High':'trapmf',[120 180 300 300]
+
+[Output1]
+Name='ActivityIndex'
+Range=[0 100]
+NumMFs=3
+MF1='Low':'trapmf',[0 0 30 40]
+MF2='Medium':'trapmf',[30 40 60 70]
+MF3='High':'trapmf',[60 70 100 100]
+
+[Rules]
